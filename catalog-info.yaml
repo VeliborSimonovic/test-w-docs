@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-w-docs
+  description: Docs Test
+  annotations:
+    github.com/project-slug: VeliborSimonovic/test-w-docs
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
